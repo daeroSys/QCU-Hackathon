@@ -1,0 +1,57 @@
+# Python / Server
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Secrets, Keys, and Local Databases (NEVER COMMIT)
+*.pem
+*.key
+*.secret
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+Mobileapp/server/data/
+!Mobileapp/server/data/.gitkeep
+.env
+.env.*
+
+# Flutter / Dart / Android
+Mobileapp/app/.dart_tool/
+Mobileapp/app/.packages
+Mobileapp/app/build/
+Mobileapp/app/.flutter-plugins
+Mobileapp/app/.flutter-plugins-dependencies
+Mobileapp/app/.metadata
+Mobileapp/app/android/.gradle/
+Mobileapp/app/android/captures/
+Mobileapp/app/android/local.properties
+Mobileapp/app/android/key.properties
+Mobileapp/app/android/*.jks
+Mobileapp/app/android/*.keystore
+Mobileapp/app/android/app/debug/
+Mobileapp/app/android/app/profile/
+Mobileapp/app/android/app/release/
+Mobileapp/app/ios/Flutter/ephemeral/
+Mobileapp/app/linux/flutter/ephemeral/
+Mobileapp/app/macos/Flutter/ephemeral/
+Mobileapp/app/windows/flutter/ephemeral/
+
+# Build / Backup Artifacts
+*.apk
+*.aab
+*.ipa
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
