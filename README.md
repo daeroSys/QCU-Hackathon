@@ -21,7 +21,7 @@ QCU-Hackathon/
 
 ### 1. Start the Shared FastAPI Server (LAN + Webform + Staff API)
 ```powershell
-cd "QCU-Hackathon\Mobileapp\server"
+cd "Mobileapp\server"
 python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 - Participant Registration Page (`Webform/`): `http://192.168.14.60:8000/register/CCS-SUMMIT`
@@ -31,11 +31,11 @@ python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 ### 2. Run Automated Tests
 ```powershell
 # Backend registration, auth boundary, crypto & concurrency tests
-cd "QCU-Hackathon\Mobileapp"
+cd "Mobileapp"
 python -m pytest server/tests/test_server.py -v
 
 # Flutter cross-language Ed25519, QR classifier, SQLite restart & sync tests
-cd "QCU-Hackathon\Mobileapp\app"
+cd "Mobileapp\app"
 flutter test
 ```
 
