@@ -259,9 +259,9 @@ class LocalScanRecord {
         'tk': ticketId,
         'od': originDeviceId,
         'ts': scannedAtMs,
-        'st': outcome == ScanOutcome.validConfirmed
-            ? 'VALID_CONFIRMED'
-            : 'VALID_PROVISIONAL',
+        // Must equal the status covered by the origin device's record signature,
+        // which is always signed at scan time as VALID_PROVISIONAL.
+        'st': 'VALID_PROVISIONAL',
         'sg': recordSigB64u,
         'hr': holderRef,
       };
