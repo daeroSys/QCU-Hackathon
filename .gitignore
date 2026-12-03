@@ -18,31 +18,36 @@ ENV/
 *.db-journal
 *.db-shm
 *.db-wal
-server/data/
-!server/data/.gitkeep
+Mobileapp/server/data/
+!Mobileapp/server/data/.gitkeep
 .env
 .env.*
 
 # Flutter / Dart / Android
-app/.dart_tool/
-app/.packages
-app/build/
-app/.flutter-plugins
-app/.flutter-plugins-dependencies
-app/.metadata
-app/android/.gradle/
-app/android/captures/
-app/android/local.properties
-app/android/key.properties
-app/android/*.jks
-app/android/*.keystore
-app/android/app/debug/
-app/android/app/profile/
-app/android/app/release/
-app/ios/Flutter/ephemeral/
-app/linux/flutter/ephemeral/
-app/macos/Flutter/ephemeral/
-app/windows/flutter/ephemeral/
+Mobileapp/app/.dart_tool/
+Mobileapp/app/.packages
+Mobileapp/app/build/
+Mobileapp/app/.flutter-plugins
+Mobileapp/app/.flutter-plugins-dependencies
+Mobileapp/app/.metadata
+Mobileapp/app/android/.gradle/
+Mobileapp/app/android/captures/
+Mobileapp/app/android/local.properties
+Mobileapp/app/android/key.properties
+Mobileapp/app/android/*.jks
+Mobileapp/app/android/*.keystore
+Mobileapp/app/android/app/debug/
+Mobileapp/app/android/app/profile/
+Mobileapp/app/android/app/release/
+Mobileapp/app/ios/Flutter/ephemeral/
+Mobileapp/app/linux/flutter/ephemeral/
+Mobileapp/app/macos/Flutter/ephemeral/
+Mobileapp/app/windows/flutter/ephemeral/
+
+# Build / Backup Artifacts
+*.apk
+*.aab
+*.ipa
 
 # IDE & OS
 .idea/

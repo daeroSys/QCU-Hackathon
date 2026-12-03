@@ -1,10 +1,10 @@
 # AIRGATE Participant Website
 
-Mobile-first participant registration UI for CCS Summit. The website is served by the shared FastAPI server and calls only the public event and registration endpoints in `../shared/registration-contract.md`.
+Mobile-first participant registration UI for CCS Summit. The website is served by the shared FastAPI server and calls only the public event and registration endpoints in `../Mobileapp/shared/registration-contract.md`.
 
 ## Integrated serving
 
-The backend resolves `AIRGATE_WEB_DIR` to the repository `web/` directory by default. Start the one shared backend from `server/`:
+The backend resolves `AIRGATE_WEB_DIR` to the repository `Webform/` directory by default. Start the one shared backend from `Mobileapp/server/`:
 
 ```powershell
 python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
